@@ -1,0 +1,19 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body{
+    background: linear-gradient(
+    270deg, 
+    #950a4f, 
+    #22043e,    
+    #760143,   
+    #301747,
+    #571335,
+    #391e54    
+  );
+}
