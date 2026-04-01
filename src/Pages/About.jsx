@@ -9,15 +9,20 @@ function About() {
 >
   <div className=" backdrop-blur-md rounded-2xl shadow-2xl p-12 max-w-4xl text-center">
    
-    <h2 className="text-5xl font-extrabold mb-8 text-purple-200">
-      About Me
-    </h2>
-    
-    <p className="text-xl text-gray-300 leading-relaxed">
-      Hi, I’m <span className="font-semibold text-purple-50">Payal</span>!  
-      Currently pursuing <span className="font-semibold">B.Tech</span> and deeply passionate about 
-      <span className="font-semibold text-pink-500"> web development</span>.  
-      I love building creative projects, experimenting with magical UI effects, and sharing knowledge with my coding community.
+     <h2 className="text-3xl font-bold text-white mb-6">About Me</h2>
+    <p className="text-lg text-gray-200 mb-4">
+      I’m a passionate Full‑Stack Web Developer skilled in React, Node.js, Express, 
+      MongoDB, MySQL, and Spring Boot. I love building impactful apps with clean UI 
+      and efficient backend logic.
+    </p>
+    <p className="text-lg text-gray-200 mb-4">
+      Alongside web development, I have a strong background in Java and Data Structures 
+      & Algorithms. I’ve solved over <span className="text-pink-400 font-semibold">150+ LeetCode problems</span>, 
+      which sharpened my analytical thinking and debugging skills.
+    </p>
+    <p className="text-lg text-gray-200">
+      My goal is to combine technical expertise with creative design to deliver 
+      professional, user‑friendly solutions for clients and recruiters.
     </p>
   </div>
 </section>

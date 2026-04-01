@@ -38,26 +38,28 @@ function Home() {
   return (
    <>
    <section id="home"
-   className="min-h-screen flex items-center justify-center relative px-6 overflow-hidden"
-   >
+   className="min-h-screen flex items-center justify-center relative px-6 overflow-hidden ">
+    <div className="backdrop-blur-md rounded-3xl shadow-2xl p-12 max-w-6xl flex flex-col items-center justify-center mt-30 mb-30">
      <div 
       ref={homeRef} 
       className="flex h-screen justify-center items-center gap-20 px-10"
     >
       {/* Text content (Left side) */}
       <div className="max-w-lg text-left">
-        <h1 className="home-name text-4xl font-extrabold bg-gradient-to-r from-purple-500 via-pink-500 to-yellow-500 bg-clip-text text-transparent">
-          PAYAL BAINSLA
-        </h1>
-        <p className="home-desc mt-4 text-lg text-white leading-relaxed">
-          I am a passionate web developer with expertise in React, Tailwind CSS, and JavaScript.
-        </p>
-        <p className="home-desc mt-2 text-lg text-white leading-relaxed">
-          I create responsive and user-friendly websites that provide an exceptional user experience.
-        </p>
-        <p className="home-desc mt-2 text-lg text-white leading-relaxed">
-          With a strong focus on clean code and modern design principles, I strive to deliver high-quality solutions.
-        </p>
+        <h1 className="text-4xl md:text-6xl font-bold text-white mb-4">
+    Hi, I'm Payal Bainsla
+  </h1>
+  <h2 className="text-2xl md:text-3xl text-pink-400 font-semibold mb-6">
+    Full‑Stack Web Developer | Java & DSA Enthusiast
+  </h2>
+  <p className="text-lg md:text-xl text-gray-200 max-w-2xl">
+    I build scalable web applications using React, Node.js, Express, and MongoDB. 
+    With a strong foundation in Java and Data Structures & Algorithms, I’ve solved 
+    150+ problems on LeetCode, sharpening my problem‑solving and backend logic skills.
+  </p>
+  <a href="#projects" className="mt-8 bg-pink-500 text-white px-6 py-3 rounded-lg hover:bg-pink-700 transition pt-2 inline-block  font-semibold ">
+    View My Work
+  </a>
       </div>
 
       {/* Rotating border + image (Right side) */}
@@ -74,8 +76,9 @@ function Home() {
       </div>
       
     </div>
+    </div>
    </section>
-    <div className="h-1 w-3/4 mx-auto bg-gradient-to-r from-purple-500 via-pink-500 to-purple-500 rounded-full"></div>
+    <div className="h-1 w-3/4 mx-auto bg-gradient-to-r from-purple-500 via-pink-500 to-purple-500 rounded-full mt-10px"></div>
 
    </>
   );

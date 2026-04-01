@@ -46,6 +46,7 @@ function Navbar() {
        <li><a href="#skills" className="nav-link text-lg hover:text-purple-900 transition-colors duration-300">Skills</a></li>
         <li><a href="#projects" className="nav-link text-lg hover:text-purple-900 transition-colors duration-300">Projects</a></li>
         <li><a href="#resume" className="nav-link text-lg hover:text-purple-900 transition-colors duration-300">Resume</a></li>
+        <li><a href="#certificates" className="nav-link text-lg hover:text-purple-900 transition-colors duration-300">Certificates</a></li>
         <li><a href="#contact" className="nav-link text-lg hover:text-purple-900 transition-colors duration-300">Contact</a></li>
       </ul>
     </nav>

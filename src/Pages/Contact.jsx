@@ -30,7 +30,7 @@ function Contact() {
 
   return (
     <section id="contact" className="min-h-screen flex items-center justify-center px-6">
-      <div className="h-100 w-200 backdrop-blur-md rounded-2xl shadow-2xl p-12 max-w-4xl text-center flex flex-col gap-10">
+      <div className="h-100 w-200 backdrop-blur-md rounded-2xl shadow-2xl p-12 max-w-4xl text-center flex flex-col gap-10 mt-30 mb-30">
         
         <h2 className="text-2xl font-bold text-white">Get in Touch</h2>
         
